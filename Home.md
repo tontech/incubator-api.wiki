@@ -1,22 +1,26 @@
 Welcome to the incubator-api wiki!
 
-<h3>Signin</h3>
+<h3>CREATE MACHINE SETTINGS</h3>
 
 POST
-https://ae93d7f8.us-south.apigw.appdomain.cloud/appid/auth
+https://incubator-server.us-south.cf.appdomain.cloud/settings
 
 Headers
 Content-Type: application/json <br>
-X-IBM-Client-Id: 2c25fe40-a789-409d-b451-054b687605eb <br>
 
 Body
 ```
 {
-   username: user@gmail.com,
-   password: userpass
-   action: ‘signin’,
-   channel: “pos”,
-   pos_id: “”
+   humidity_min: Float,
+   humidity_max: Float,
+   temperature_min: Float,
+   temperature_max: Float,
+   incubation_days: Int,
+   tilting_interval: Float(in hours),
+   heater: Boolean(Default=False),
+   heater_fan_motor: Boolean(Default=False),
+   humidifier: Boolean(Default=False),
+  humidifier_fan_motor: Boolean(Default=False)
 }
 ```
 
