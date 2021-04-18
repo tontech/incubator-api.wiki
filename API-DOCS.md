@@ -63,7 +63,7 @@ https://incubator-server.us-south.cf.appdomain.cloud/settings
 Headers
 Content-Type: application/json <br>
 
-Args
+Query Params
 ```
 {
    machine_id: String
@@ -98,7 +98,7 @@ https://incubator-server.us-south.cf.appdomain.cloud/incubation
 Headers
 Content-Type: application/json <br>
 
-Body
+Query Params
 ```
 {
    machine_id: String
